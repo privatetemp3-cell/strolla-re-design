@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A redesigned concept website for Strolla Restaurant & Bar in Sea Point, Cape Town."
+    />
+    <title>Strolla Restaurant & Bar | Sea Point</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Strolla home">
+        <span>
+          <strong>Strolla</strong>
+          <small>Restaurant & Bar</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#deck">The Deck</a>
+        <a href="#families">Families</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="header-cta" href="https://www.dineplan.com/restaurants/strolla-restaurant-and-bar" target="_blank" rel="noreferrer">
+        Book
+      </a>
+    </header>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" role="img" aria-label="A coastal restaurant deck with cocktails, sushi, and an Atlantic Ocean view"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Sea Point promenade · Cape Town</p>
+          <h1 id="hero-title">Coffee after the run. Cocktails for the sunset.</h1>
+          <p class="hero-copy">
+            Strolla is the local all-day hangout beside the Atlantic: Bootlegger coffee,
+            relaxed meals, sushi, kids facilities, and an upstairs deck made for golden hour.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://www.dineplan.com/restaurants/strolla-restaurant-and-bar" target="_blank" rel="noreferrer">
+              Reserve a table
+            </a>
+            <a class="btn btn-ghost" href="#menu">Explore the menu</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Strolla quick details">
+          <span>Open daily</span>
+          <strong>07:00-23:00</strong>
+          <a href="tel:+27214307778">+27 21 430 7778</a>
+        </aside>
+      </section>
+
+      <section class="intro section-pad">
+        <div class="intro-copy">
+          <p class="eyebrow">Redesigned around the real occasion</p>
+          <h2>A clearer promise: relaxed coastal dining from first coffee to last drink.</h2>
+        </div>
+        <div class="intro-grid" aria-label="Strolla highlights">
+          <article>
+            <span>01</span>
+            <h3>Promenade Ritual</h3>
+            <p>Walk in from Beach Road for a quick coffee, breakfast bite, or a laptop-friendly table with Wi-Fi.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Easy All-Day Food</h3>
+            <p>Simple, polished plates: sushi, seafood, burgers, pizza, salads, and generous brunch staples.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Sunset Deck</h3>
+            <p>A casual upstairs deck for sea air, cocktails, late lunches, and golden-hour plans that stretch.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-feature" id="deck">
+        <div class="feature-image feature-deck" aria-hidden="true"></div>
+        <div class="feature-copy">
+          <p class="eyebrow">The Deck</p>
+          <h2>Sea breeze, cold drinks, and a view that does half the hosting.</h2>
+          <p>
+            The old site buries the best part. This redesign puts the deck up front:
+            a Cape Town sundowner spot with enough polish for visitors and enough ease for locals.
+          </p>
+          <dl class="detail-list">
+            <div>
+              <dt>Best for</dt>
+              <dd>Sunset drinks, seafood, casual dinners</dd>
+            </div>
+            <div>
+              <dt>Mood</dt>
+              <dd>Open-air, low-pressure, ocean-facing</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="menu section-pad" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <p class="eyebrow">All-day menu</p>
+          <h2 id="menu-title">One place, four reasons to stop.</h2>
+        </div>
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab is-active" type="button" role="tab" aria-selected="true" data-menu="morning">Morning</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-menu="lunch">Lunch</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-menu="sunset">Sunset</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-menu="kids">Kids</button>
+        </div>
+        <div class="menu-board" data-menu-board></div>
+      </section>
+
+      <section class="band" id="families">
+        <div>
+          <p class="eyebrow">Family-friendly without losing the grown-up mood</p>
+          <h2>Kids entertained. Parents still get the view.</h2>
+        </div>
+        <p>
+          Strolla already has a strong family advantage. The redesign gives it a dedicated
+          moment: supervised-style kids facilities, parent-friendly seating, and a clear note
+          that kids under 10 use the kids area with an indemnity.
+        </p>
+      </section>
+
+      <section class="experience section-pad" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Choose your Strolla</p>
+          <h2 id="experience-title">Different pace, same table.</h2>
+        </div>
+        <div class="experience-grid">
+          <article class="experience-card">
+            <img
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
+              alt="Coffee being served in a cafe"
+            />
+            <div>
+              <h3>07:00 Coffee</h3>
+              <p>Bootlegger coffee, breakfast snacks, post-promenade energy.</p>
+            </div>
+          </article>
+          <article class="experience-card">
+            <img
+              src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?auto=format&fit=crop&w=900&q=80"
+              alt="Fresh sushi arranged on a dark plate"
+            />
+            <div>
+              <h3>Lunch With Friends</h3>
+              <p>Sushi, seafood, burgers, pizza, salads, and easy shared plates.</p>
+            </div>
+          </article>
+          <article class="experience-card">
+            <img
+              src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80"
+              alt="Cocktails prepared at a bar"
+            />
+            <div>
+              <h3>Sunset Drinks</h3>
+              <p>Classy cocktails on the deck with the Atlantic doing its thing.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="visit" id="visit">
+        <div class="visit-panel">
+          <p class="eyebrow">Visit</p>
+          <h2>313 Beach Road, Sea Point</h2>
+          <p>
+            Alongside the Peninsula All-Suite Hotel, just off the promenade.
+            Open every day from 07:00 to 23:00.
+          </p>
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="https://www.google.com/maps/place/Strolla+Restaurant+%26+Bar/@-33.9214585,18.3774293,17z/data=!3m1!4b1!4m6!3m5!1s0x1dcc66dff7424795:0xdfbd0d4a66ededd7!8m2!3d-33.9214585!4d18.3800042!16s%2Fg%2F11clhsljdj" target="_blank" rel="noreferrer">
+              Get directions
+            </a>
+            <a class="btn btn-ghost light" href="tel:+27214307778">Call now</a>
+          </div>
+        </div>
+        <div class="map-card" aria-label="Google map showing Strolla Restaurant and Bar in Sea Point">
+          <iframe
+            title="Strolla Restaurant & Bar on Google Maps"
+            src="https://www.google.com/maps?q=Strolla%20Restaurant%20%26%20Bar%2C%20313%20Beach%20Road%2C%20Sea%20Point%2C%20Cape%20Town&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Strolla</strong>
+        <span>Restaurant & Bar · Sea Point</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://strolla.co.za/" target="_blank" rel="noreferrer">Current site</a>
+        <a href="https://www.dineplan.com/restaurants/strolla-restaurant-and-bar" target="_blank" rel="noreferrer">Dineplan</a>
+      </div>
+    </footer>
+
+    <nav class="mobile-actions" aria-label="Quick actions">
+      <a href="tel:+27214307778">Call</a>
+      <a href="https://www.dineplan.com/restaurants/strolla-restaurant-and-bar" target="_blank" rel="noreferrer">Book</a>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>
